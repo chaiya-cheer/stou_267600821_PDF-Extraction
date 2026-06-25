@@ -1,0 +1,131 @@
+﻿Cell: $A$9 | Value: บ่อพักเลขที่ | Bold: False
+Cell: $C$9 | Value:  | Bold: False
+Merge Area: $D$9:$F$9 | Value:  | Bold: True
+Cell: $H$9 | Value: ถึงบ่อพักเลขที่ | Bold: False
+Merge Area: $K$9:$N$9 | Value:  | Bold: True
+Cell: $O$9 | Value: ระยะทาง | Bold: False
+Merge Area: $Q$9:$T$9 | Value:  | Bold: True
+Cell: $U$9 | Value: เมตร (WW) | Bold: False
+Cell: $W$9 | Value:  | Bold: False
+Cell: $A$10 | Value: ชนิดท่อ | Bold: False
+Merge Area: $C$10:$F$10 | Value:  | Bold: True
+Cell: $H$10 | Value: ขนาดท่อ ฦ  | Bold: False
+Merge Area: $J$10:$L$10 | Value:  | Bold: True
+Cell: $M$10 | Value: มม. | Bold: False
+Cell: $N$10 | Value: จำนวน | Bold: False
+Cell: $O$10 | Value:  | Bold: False
+Merge Area: $P$10:$Q$10 | Value:  | Bold: True
+Cell: $R$10 | Value: ท่อ | Bold: False
+Cell: $S$10 | Value: เรียง | Bold: False
+Merge Area: $T$10:$V$10 | Value:  | Bold: True
+Cell: $W$10 | Value:  | Bold: False
+Cell: $A$11 | Value: ขนาด  Dummy  มาตรฐาน ความยาวส่วนที่ตรง | Bold: False
+Merge Area: $J$11:$L$11 | Value:  | Bold: True
+Cell: $M$11 | Value: มม. | Bold: False
+Cell: $N$11 | Value: จำนวน | Bold: False
+Cell: $O$11 | Value:  | Bold: False
+Merge Area: $P$11:$Q$11 | Value:  | Bold: True
+Cell: $R$11 | Value: มม. | Bold: False
+Cell: $S$11 | Value: เส้นผ่าศูนย์กลาง | Bold: False
+Cell: $V$11 | Value:  | Bold: True
+Cell: $W$11 | Value: มม. | Bold: False
+Cell: $A$12 | Value: ขนาด  Dummy  ที่ใช้ทดสอบ  1. ความยาวส่วนที่ตรง | Bold: False
+Merge Area: $K$12:$M$12 | Value:  | Bold: True
+Cell: $N$12 | Value: มม. ยาวรวม | Bold: False
+Merge Area: $P$12:$Q$12 | Value:  | Bold: True
+Cell: $R$12 | Value: มม. | Bold: False
+Cell: $S$12 | Value: เส้นผ่าศูนย์กลาง | Bold: False
+Cell: $V$12 | Value:  | Bold: True
+Cell: $W$12 | Value: มม. | Bold: False
+Cell: $A$13 | Value: ขนาด  Dummy  ที่ใช้ทดสอบ  2. ความยาวส่วนที่ตรง | Bold: False
+Cell: $K$13 | Value:  | Bold: False
+Cell: $L$13 | Value:  | Bold: False
+Cell: $M$13 | Value:  | Bold: False
+Cell: $N$13 | Value: มม. ยาวรวม | Bold: False
+Cell: $P$13 | Value:  | Bold: False
+Cell: $Q$13 | Value:  | Bold: False
+Cell: $R$13 | Value: มม. | Bold: False
+Cell: $S$13 | Value: เส้นผ่าศูนย์กลาง | Bold: False
+Cell: $V$13 | Value:  | Bold: False
+Cell: $W$13 | Value: มม. | Bold: False
+Cell: $A$14 | Value: ขนาด  Dummy  ที่ใช้ทดสอบ  3. ความยาวส่วนที่ตรง | Bold: False
+Cell: $K$14 | Value:  | Bold: False
+Cell: $L$14 | Value:  | Bold: False
+Cell: $M$14 | Value:  | Bold: False
+Cell: $N$14 | Value: มม. ยาวรวม | Bold: False
+Cell: $P$14 | Value:  | Bold: False
+Cell: $Q$14 | Value:  | Bold: False
+Cell: $R$14 | Value: มม. | Bold: False
+Cell: $S$14 | Value: เส้นผ่าศูนย์กลาง | Bold: False
+Cell: $V$14 | Value:  | Bold: False
+Cell: $W$14 | Value: มม. | Bold: False
+Merge Area: $A$15:$V$16 | Value: รายละเอียดและผลการตรวจสอบ | Bold: True
+Cell: $W$15 | Value:  | Bold: True
+Cell: $W$16 | Value:  | Bold: True
+Merge Area: $A$17:$A$18 | Value: ท่อที่ | Bold: False
+Merge Area: $B$17:$D$17 | Value: ใช้  Rodduct | Bold: False
+Merge Area: $E$17:$G$17 | Value: ใช้ท่อ PVC | Bold: False
+Merge Area: $H$17:$J$17 | Value: ใช้พลั่วขนาด........ | Bold: False
+Merge Area: $K$17:$L$17 | Value: ใช้น้ำฉีด | Bold: False
+Merge Area: $M$17:$O$17 | Value: Dummy ทดสอบ1 | Bold: False
+Merge Area: $P$17:$R$17 | Value: Dummy ทดสอบ2 | Bold: False
+Merge Area: $S$17:$U$17 | Value: Dummy ทดสอบ3 | Bold: False
+Merge Area: $V$17:$W$18 | Value: หมายเหตุ | Bold: False
+Cell: $B$18 | Value: ผ่าน | Bold: False
+Merge Area: $C$18:$D$18 | Value: ติด/ระยะ | Bold: False
+Cell: $E$18 | Value: ผ่าน | Bold: False
+Merge Area: $F$18:$G$18 | Value: ติด/ระยะ | Bold: False
+Cell: $H$18 | Value: ผ่าน | Bold: False
+Merge Area: $I$18:$J$18 | Value: ติด/ระยะ | Bold: False
+Cell: $K$18 | Value: มี | Bold: False
+Cell: $L$18 | Value: ไม่มี | Bold: False
+Cell: $M$18 | Value: ผ่าน | Bold: False
+Merge Area: $N$18:$O$18 | Value: ติด/ระยะ | Bold: False
+Cell: $P$18 | Value: ผ่าน | Bold: False
+Merge Area: $Q$18:$R$18 | Value: ติด/ระยะ | Bold: False
+Cell: $S$18 | Value: ผ่าน | Bold: False
+Merge Area: $T$18:$U$18 | Value: ติด/ระยะ | Bold: False
+Cell: $A$19 | Value: 1 | Bold: False
+Cell: $B$19 | Value:  | Bold: True
+Cell: $C$19 | Value:  | Bold: False
+Cell: $D$19 | Value:  | Bold: False
+Cell: $E$19 | Value:  | Bold: False
+Cell: $F$19 | Value:  | Bold: False
+Cell: $G$19 | Value:  | Bold: False
+Cell: $H$19 | Value:  | Bold: False
+Cell: $I$19 | Value:  | Bold: False
+Cell: $J$19 | Value:  | Bold: False
+Cell: $K$19 | Value:  | Bold: False
+Cell: $L$19 | Value:  | Bold: False
+Cell: $M$19 | Value:  | Bold: True
+Cell: $N$19 | Value:  | Bold: False
+Cell: $O$19 | Value:  | Bold: False
+Cell: $P$19 | Value:  | Bold: False
+Cell: $Q$19 | Value:  | Bold: False
+Cell: $R$19 | Value:  | Bold: False
+Cell: $S$19 | Value:  | Bold: False
+Cell: $T$19 | Value:  | Bold: False
+Cell: $U$19 | Value:  | Bold: False
+Merge Area: $V$19:$W$19 | Value:  | Bold: False
+Cell: $A$20 | Value: 2 | Bold: False
+Cell: $B$20 | Value:  | Bold: True
+Cell: $C$20 | Value:  | Bold: False
+Cell: $D$20 | Value:  | Bold: False
+Cell: $E$20 | Value:  | Bold: False
+Cell: $F$20 | Value:  | Bold: False
+Cell: $G$20 | Value:  | Bold: False
+Cell: $H$20 | Value:  | Bold: False
+Cell: $I$20 | Value:  | Bold: False
+Cell: $J$20 | Value:  | Bold: False
+Cell: $K$20 | Value:  | Bold: False
+Cell: $L$20 | Value:  | Bold: False
+Cell: $M$20 | Value:  | Bold: True
+Cell: $N$20 | Value:  | Bold: False
+Cell: $O$20 | Value:  | Bold: False
+Cell: $P$20 | Value:  | Bold: False
+Cell: $Q$20 | Value:  | Bold: False
+Cell: $R$20 | Value:  | Bold: False
+Cell: $S$20 | Value:  | Bold: False
+Cell: $T$20 | Value:  | Bold: False
+Cell: $U$20 | Value:  | Bold: False
+Merge Area: $V$20:$W$20 | Value:  | Bold: False

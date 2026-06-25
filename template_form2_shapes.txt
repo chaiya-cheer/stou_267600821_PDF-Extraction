@@ -1,0 +1,8 @@
+﻿GroupItem: Oval 7 | Text: x
+GroupItem: Oval 8 | Text: x
+GroupItem: Oval 9 | Text: x
+GroupItem: Oval 10 | Text: x
+GroupItem: Oval 13 | Text: x
+GroupItem: Oval 14 | Text: x
+GroupItem: Oval 15 | Text: x
+GroupItem: Oval 16 | Text: x

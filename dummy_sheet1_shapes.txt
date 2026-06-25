@@ -1,0 +1,6 @@
+﻿Shape2: Group 11 | Text: 
+GroupItem: Oval 18 | Text: 1
+GroupItem: Oval 19 | Text: 2
+Shape2: Group 17 | Text: 
+GroupItem: Oval 22 | Text: 1
+GroupItem: Oval 23 | Text: 2
